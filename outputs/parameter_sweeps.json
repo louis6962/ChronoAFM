@@ -1,0 +1,1270 @@
+{
+  "schema": "c2_07_parameter_sweeps_v1",
+  "wall_time_s": 3.7294118749996414,
+  "workers_used": 10,
+  "total_simulations": 237,
+  "sweep_a_mechanics": {
+    "e_grid_gpa": [
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0
+    ],
+    "w_grid_mj": [
+      10.0,
+      25.0,
+      50.0,
+      80.0,
+      120.0
+    ],
+    "modulus_sweep_at_w50mJ": [
+      {
+        "e_gpa": 0.1,
+        "w_mj": 50.0,
+        "contact_delta_nm": 7.197479258533956,
+        "contact_peak_force_nN": 5.005441475981099,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.7301087861603457,
+        "tapping_phase_deg": 105.6272098799129,
+        "tapping_ediss_eV": 254.6237068737721,
+        "tapping_peak_force_nN": 14.960508395152695,
+        "tapping_min_force_nN": -20.218565373624543,
+        "wavemode_e_est_GPa": 0.16328742901826646,
+        "wavemode_e_rel_err_pct": 63.28742901826645,
+        "wavemode_adhesion_nN": 4.95476856921791,
+        "wavemode_deformation_nm": 19.848345193846352,
+        "wavemode_peak_force_nN": 5.0036834361418565,
+        "wavemode_ediss_eV": 420.66757305139583
+      },
+      {
+        "e_gpa": 0.3,
+        "w_mj": 50.0,
+        "contact_delta_nm": 3.4601871226390277,
+        "contact_peak_force_nN": 5.005589737831473,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.7301040036934863,
+        "tapping_phase_deg": 100.60274489581971,
+        "tapping_ediss_eV": 270.8285155800014,
+        "tapping_peak_force_nN": 16.17599777622092,
+        "tapping_min_force_nN": -20.23109885267967,
+        "wavemode_e_est_GPa": 0.36304853638503615,
+        "wavemode_e_rel_err_pct": 21.016178795012053,
+        "wavemode_adhesion_nN": 3.7411849928554903,
+        "wavemode_deformation_nm": 14.036798327632185,
+        "wavemode_peak_force_nN": 5.003778943924794,
+        "wavemode_ediss_eV": 217.1634078010149
+      },
+      {
+        "e_gpa": 1.0,
+        "w_mj": 50.0,
+        "contact_delta_nm": 1.550649899537052,
+        "contact_peak_force_nN": 5.005667082185904,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.730101597495679,
+        "tapping_phase_deg": 82.20357773211825,
+        "tapping_ediss_eV": 277.2384258312607,
+        "tapping_peak_force_nN": 18.98250363120257,
+        "tapping_min_force_nN": -18.816178309853736,
+        "wavemode_e_est_GPa": 1.086932611406648,
+        "wavemode_e_rel_err_pct": 8.693261140664799,
+        "wavemode_adhesion_nN": 3.141223420339667,
+        "wavemode_deformation_nm": 1.544464375665648,
+        "wavemode_peak_force_nN": 5.003817064266185,
+        "wavemode_ediss_eV": 108.80274666618656
+      },
+      {
+        "e_gpa": 3.0,
+        "w_mj": 50.0,
+        "contact_delta_nm": 0.7454747171015129,
+        "contact_peak_force_nN": 5.005699896657233,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.730100587064744,
+        "tapping_phase_deg": 58.868631031045666,
+        "tapping_ediss_eV": 167.2891336830141,
+        "tapping_peak_force_nN": 20.1984740047152,
+        "tapping_min_force_nN": -13.342740087898504,
+        "wavemode_e_est_GPa": 3.088466870051444,
+        "wavemode_e_rel_err_pct": 2.948895668381472,
+        "wavemode_adhesion_nN": 3.1410700650499046,
+        "wavemode_deformation_nm": 0.7435571966394333,
+        "wavemode_peak_force_nN": 5.003832145916529,
+        "wavemode_ediss_eV": 118.12251950525436
+      },
+      {
+        "e_gpa": 10.0,
+        "w_mj": 50.0,
+        "contact_delta_nm": 0.334077393565708,
+        "contact_peak_force_nN": 5.005716687372226,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.7301000711966286,
+        "tapping_phase_deg": 46.21233271904924,
+        "tapping_ediss_eV": 57.92646261678168,
+        "tapping_peak_force_nN": 23.32690217761288,
+        "tapping_min_force_nN": -7.666443383552181,
+        "wavemode_e_est_GPa": 10.090366676333225,
+        "wavemode_e_rel_err_pct": 0.9036667633322537,
+        "wavemode_adhesion_nN": 3.140974207935343,
+        "wavemode_deformation_nm": 0.33358920447761525,
+        "wavemode_peak_force_nN": 5.003839754284523,
+        "wavemode_ediss_eV": 123.91865417619066
+      },
+      {
+        "e_gpa": 30.0,
+        "w_mj": 50.0,
+        "contact_delta_nm": 0.16060765910652045,
+        "contact_peak_force_nN": 5.00572376976748,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.730099853694558,
+        "tapping_phase_deg": 42.469627832873456,
+        "tapping_ediss_eV": 19.6865691695058,
+        "tapping_peak_force_nN": 29.969996231946734,
+        "tapping_min_force_nN": -5.067279380106281,
+        "wavemode_e_est_GPa": 30.09237400987308,
+        "wavemode_e_rel_err_pct": 0.3079133662435988,
+        "wavemode_adhesion_nN": 3.1410607005459963,
+        "wavemode_deformation_nm": 0.16027793967687431,
+        "wavemode_peak_force_nN": 5.003842951597774,
+        "wavemode_ediss_eV": 126.57329524905938
+      },
+      {
+        "e_gpa": 100.0,
+        "w_mj": 50.0,
+        "contact_delta_nm": 0.07197479258533959,
+        "contact_peak_force_nN": 5.005727388690353,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.7300997425601075,
+        "tapping_phase_deg": 40.9877059678382,
+        "tapping_ediss_eV": 5.911401369088327,
+        "tapping_peak_force_nN": 41.94346809732072,
+        "tapping_min_force_nN": -3.8570276411119475,
+        "wavemode_e_est_GPa": 100.10524716611094,
+        "wavemode_e_rel_err_pct": 0.10524716611094222,
+        "wavemode_adhesion_nN": 3.140501917801475,
+        "wavemode_deformation_nm": 0.07181503066481162,
+        "wavemode_peak_force_nN": 5.003844583693259,
+        "wavemode_ediss_eV": 127.97266802585739
+      }
+    ],
+    "adhesion_sweep_at_E3GPa": [
+      {
+        "e_gpa": 3.0,
+        "w_mj": 10.0,
+        "contact_delta_nm": 0.5828352155972979,
+        "contact_peak_force_nN": 5.005695917434092,
+        "contact_adhesion_dmt_nN": 0.6283185307179586,
+        "contact_friction_nN": 1.196029959233805,
+        "tapping_phase_deg": 54.46929203565644,
+        "tapping_ediss_eV": 132.8396834727587,
+        "tapping_peak_force_nN": 19.678796908347273,
+        "tapping_min_force_nN": -9.93075617956011,
+        "wavemode_e_est_GPa": 3.0504987801701655,
+        "wavemode_e_rel_err_pct": 1.6832926723388504,
+        "wavemode_adhesion_nN": 0.704220048865093,
+        "wavemode_deformation_nm": 2.6674324469119575,
+        "wavemode_peak_force_nN": 5.003830355572546,
+        "wavemode_ediss_eV": 17.696941547797596
+      },
+      {
+        "e_gpa": 3.0,
+        "w_mj": 25.0,
+        "contact_delta_nm": 0.6462075228612106,
+        "contact_peak_force_nN": 5.005697645741874,
+        "contact_adhesion_dmt_nN": 1.5707963267948966,
+        "contact_friction_nN": 1.3963064372995524,
+        "tapping_phase_deg": 56.00477212147485,
+        "tapping_ediss_eV": 145.30118961197434,
+        "tapping_peak_force_nN": 19.877836676049178,
+        "tapping_min_force_nN": -11.220341339390707,
+        "wavemode_e_est_GPa": 3.093256977809725,
+        "wavemode_e_rel_err_pct": 3.108565926990832,
+        "wavemode_adhesion_nN": 1.5703106612309625,
+        "wavemode_deformation_nm": 0.6448959965905481,
+        "wavemode_peak_force_nN": 5.003831133556614,
+        "wavemode_ediss_eV": 40.798196268531846
+      },
+      {
+        "e_gpa": 3.0,
+        "w_mj": 50.0,
+        "contact_delta_nm": 0.7454747171015129,
+        "contact_peak_force_nN": 5.005699896657233,
+        "contact_adhesion_dmt_nN": 3.141592653589793,
+        "contact_friction_nN": 1.730100587064744,
+        "tapping_phase_deg": 58.868631031045666,
+        "tapping_ediss_eV": 167.2891336830141,
+        "tapping_peak_force_nN": 20.1984740047152,
+        "tapping_min_force_nN": -13.342740087898504,
+        "wavemode_e_est_GPa": 3.088466870051444,
+        "wavemode_e_rel_err_pct": 2.948895668381472,
+        "wavemode_adhesion_nN": 3.1410700650499046,
+        "wavemode_deformation_nm": 0.7435571966394333,
+        "wavemode_peak_force_nN": 5.003832145916529,
+        "wavemode_ediss_eV": 118.12251950525436
+      },
+      {
+        "e_gpa": 3.0,
+        "w_mj": 80.0,
+        "contact_delta_nm": 0.8565005332892947,
+        "contact_peak_force_nN": 5.005701935352319,
+        "contact_adhesion_dmt_nN": 5.026548245743669,
+        "contact_friction_nN": 2.1306535874013592,
+        "tapping_phase_deg": 62.47613922410049,
+        "tapping_ediss_eV": 192.42078941694623,
+        "tapping_peak_force_nN": 20.52020901944846,
+        "tapping_min_force_nN": -15.850023872899637,
+        "wavemode_e_est_GPa": 3.085122417635115,
+        "wavemode_e_rel_err_pct": 2.8374139211705023,
+        "wavemode_adhesion_nN": 5.026020819483452,
+        "wavemode_deformation_nm": 0.8546299406456312,
+        "wavemode_peak_force_nN": 5.003833061796284,
+        "wavemode_ediss_eV": 237.8054047126205
+      },
+      {
+        "e_gpa": 3.0,
+        "w_mj": 120.0,
+        "contact_delta_nm": 0.9942316759072892,
+        "contact_peak_force_nN": 5.005703973501543,
+        "contact_adhesion_dmt_nN": 7.5398223686155035,
+        "contact_friction_nN": 2.664724275627206,
+        "tapping_phase_deg": 68.11068937605927,
+        "tapping_ediss_eV": 225.94220179161172,
+        "tapping_peak_force_nN": 20.81133065769088,
+        "tapping_min_force_nN": -19.10111725994021,
+        "wavemode_e_est_GPa": 3.0825907962681542,
+        "wavemode_e_rel_err_pct": 2.753026542271808,
+        "wavemode_adhesion_nN": 7.5392310618884055,
+        "wavemode_deformation_nm": 0.9922209527258657,
+        "wavemode_peak_force_nN": 5.003833976188033,
+        "wavemode_ediss_eV": 500.7090528832203
+      }
+    ],
+    "highlights": {
+      "wavemode_modulus_recovery_median_err_pct": 2.948895668381472,
+      "contact_indent_0.1GPa_to_100GPa_nm": [
+        7.197479258533956,
+        0.07197479258533959
+      ],
+      "tapping_phase_0.1GPa_to_100GPa_deg": [
+        105.6272098799129,
+        40.9877059678382
+      ],
+      "wavemode_adhesion_10mJ_to_120mJ_nN": [
+        0.704220048865093,
+        7.5392310618884055
+      ]
+    }
+  },
+  "sweep_b_tip_radius": {
+    "r_tip_grid_nm": [
+      2.0,
+      4.0,
+      6.0,
+      10.0,
+      15.0,
+      20.0,
+      25.0,
+      30.0
+    ],
+    "nanoparticle_true_radius_nm": 12.0,
+    "fwhm_true_nm": 20.531186548062948,
+    "rows": [
+      {
+        "r_tip_nm": 2.0,
+        "fwhm_analytic_nm": 23.632192800960965,
+        "rq_retention_ratio": 0.9377139842595076,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 23.29251325643159,
+            "broadening_ratio": 1.1344942583763706,
+            "peak_height_nm": 11.964977794650169,
+            "rmse_vs_true_nm": 0.7413002637133984
+          },
+          "tapping": {
+            "fwhm_meas_nm": 23.476966326540833,
+            "broadening_ratio": 1.143478301732922,
+            "peak_height_nm": 11.977628241196578,
+            "rmse_vs_true_nm": 0.741236806419361
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 23.27856404352589,
+            "broadening_ratio": 1.1338148425582422,
+            "peak_height_nm": 11.961155350508161,
+            "rmse_vs_true_nm": 0.7502046560992803
+          }
+        }
+      },
+      {
+        "r_tip_nm": 4.0,
+        "fwhm_analytic_nm": 25.91232938488274,
+        "rq_retention_ratio": 0.8934766340896049,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 25.712680062435822,
+            "broadening_ratio": 1.2523718491497382,
+            "peak_height_nm": 11.965863009959579,
+            "rmse_vs_true_nm": 1.1190568592621242
+          },
+          "tapping": {
+            "fwhm_meas_nm": 25.920715695266296,
+            "broadening_ratio": 1.262504514027312,
+            "peak_height_nm": 11.979474630459501,
+            "rmse_vs_true_nm": 1.1199437002478505
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 25.6956206946424,
+            "broadening_ratio": 1.2515409489115328,
+            "peak_height_nm": 11.962211547891636,
+            "rmse_vs_true_nm": 1.1210302998204957
+          }
+        }
+      },
+      {
+        "r_tip_nm": 6.0,
+        "fwhm_analytic_nm": 27.91279080870096,
+        "rq_retention_ratio": 0.8603821689219887,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 27.761651885439107,
+            "broadening_ratio": 1.3521698719384696,
+            "peak_height_nm": 11.966429567965738,
+            "rmse_vs_true_nm": 1.3949329163423565
+          },
+          "tapping": {
+            "fwhm_meas_nm": 27.870785837171624,
+            "broadening_ratio": 1.3574853928645028,
+            "peak_height_nm": 11.982067216964554,
+            "rmse_vs_true_nm": 1.3963963773526167
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 27.74456820007704,
+            "broadening_ratio": 1.3513377872792576,
+            "peak_height_nm": 11.962733105708146,
+            "rmse_vs_true_nm": 1.3958032041482853
+          }
+        }
+      },
+      {
+        "r_tip_nm": 10.0,
+        "fwhm_analytic_nm": 31.41476265059039,
+        "rq_retention_ratio": 0.8098114960125181,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 31.250822590264505,
+            "broadening_ratio": 1.5221147846037628,
+            "peak_height_nm": 11.967621995845306,
+            "rmse_vs_true_nm": 1.803466300151946
+          },
+          "tapping": {
+            "fwhm_meas_nm": 31.40978312805771,
+            "broadening_ratio": 1.5298571787133814,
+            "peak_height_nm": 11.97562652036744,
+            "rmse_vs_true_nm": 1.8064925975685635
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 31.24492909089861,
+            "broadening_ratio": 1.521827733519204,
+            "peak_height_nm": 11.965959897132393,
+            "rmse_vs_true_nm": 1.803609841469798
+          }
+        }
+      },
+      {
+        "r_tip_nm": 15.0,
+        "fwhm_analytic_nm": 35.20501243758146,
+        "rq_retention_ratio": 0.758517944386197,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 35.13118429708558,
+            "broadening_ratio": 1.711113199173581,
+            "peak_height_nm": 11.96828122986733,
+            "rmse_vs_true_nm": 2.166604117720449
+          },
+          "tapping": {
+            "fwhm_meas_nm": 35.28653845843566,
+            "broadening_ratio": 1.7186799397020154,
+            "peak_height_nm": 11.971692339859079,
+            "rmse_vs_true_nm": 2.169383561567875
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 35.11826143660153,
+            "broadening_ratio": 1.71048377327782,
+            "peak_height_nm": 11.967238425021657,
+            "rmse_vs_true_nm": 2.166472996955945
+          }
+        }
+      },
+      {
+        "r_tip_nm": 20.0,
+        "fwhm_analytic_nm": 38.5721476474984,
+        "rq_retention_ratio": 0.7170156398819952,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 38.517535349198695,
+            "broadening_ratio": 1.8760501376299024,
+            "peak_height_nm": 11.969275443922008,
+            "rmse_vs_true_nm": 2.443019282423364
+          },
+          "tapping": {
+            "fwhm_meas_nm": 38.57665666368287,
+            "broadening_ratio": 1.8789297234904552,
+            "peak_height_nm": 11.970071287151331,
+            "rmse_vs_true_nm": 2.4449720210997077
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 38.51110072663941,
+            "broadening_ratio": 1.8757367303874999,
+            "peak_height_nm": 11.967520438600594,
+            "rmse_vs_true_nm": 2.4427699676725063
+          }
+        }
+      },
+      {
+        "r_tip_nm": 25.0,
+        "fwhm_analytic_nm": 41.64089881469779,
+        "rq_retention_ratio": 0.683217591809915,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 41.53621089765717,
+            "broadening_ratio": 2.0230789292387965,
+            "peak_height_nm": 11.968793877246195,
+            "rmse_vs_true_nm": 2.667160025201153
+          },
+          "tapping": {
+            "fwhm_meas_nm": 41.675269215998455,
+            "broadening_ratio": 2.029851958065735,
+            "peak_height_nm": 11.970245478404857,
+            "rmse_vs_true_nm": 2.669040687706442
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 41.53334222928612,
+            "broadening_ratio": 2.0229392067554253,
+            "peak_height_nm": 11.96832931218702,
+            "rmse_vs_true_nm": 2.666843731768741
+          }
+        }
+      },
+      {
+        "r_tip_nm": 30.0,
+        "fwhm_analytic_nm": 44.48102081048707,
+        "rq_retention_ratio": 0.654235678078478,
+        "modes": {
+          "contact": {
+            "fwhm_meas_nm": 44.404616379322775,
+            "broadening_ratio": 2.1627886082167134,
+            "peak_height_nm": 11.969151803897702,
+            "rmse_vs_true_nm": 2.8514283637408653
+          },
+          "tapping": {
+            "fwhm_meas_nm": 44.42566375389306,
+            "broadening_ratio": 2.163813749872361,
+            "peak_height_nm": 11.970330196476986,
+            "rmse_vs_true_nm": 2.853341620842732
+          },
+          "wavemode": {
+            "fwhm_meas_nm": 44.396333560714766,
+            "broadening_ratio": 2.1623851820148903,
+            "peak_height_nm": 11.967678948502082,
+            "rmse_vs_true_nm": 2.851094129172545
+          }
+        }
+      }
+    ],
+    "highlights": {
+      "fwhm_2nm_to_30nm_tapping_nm": [
+        23.476966326540833,
+        44.42566375389306
+      ],
+      "broadening_ratio_2nm_to_30nm": [
+        1.143478301732922,
+        2.163813749872361
+      ],
+      "rq_retention_2nm_to_30nm": [
+        0.9377139842595076,
+        0.654235678078478
+      ]
+    }
+  },
+  "sweep_c_speed_gain_cbf": {
+    "v_grid_um_s": [
+      2.0,
+      4.0,
+      8.0,
+      12.0,
+      16.0,
+      20.0,
+      28.0,
+      32.0,
+      40.0
+    ],
+    "ki_grid_inv_s": [
+      500.0,
+      1000.0,
+      2000.0,
+      4000.0,
+      8000.0,
+      16000.0
+    ],
+    "phase_diagram_highlights": {
+      "max_parachuting_pct": 37.79296875,
+      "min_rmse_nm": 0.11462882766523357,
+      "max_rmse_nm": 9.966468575674337,
+      "parachuting_at_v40_ki500_pct": 37.79296875,
+      "parachuting_at_v40_ki4000_pct": 4.6875,
+      "rmse_at_v40_ki500_nm": 9.966468575674337,
+      "rmse_at_v40_ki4000_nm": 3.2902136349715154
+    },
+    "const_vs_cbf_by_mode": {
+      "contact": {
+        "const_speed": [
+          {
+            "mode": "contact",
+            "v_max_um_s": 2.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 2.0,
+            "speedup_vs_2ums": 1.0,
+            "physical_scan_time_s": 25.801574803149606,
+            "tracking_rmse_nm": 0.33255886694181314,
+            "tr_rmse_nm": 0.5280760542126126,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.168453676384116,
+            "peak_force_max_nN": 6.534729406195302
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 4.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 4.0,
+            "speedup_vs_2ums": 2.0,
+            "physical_scan_time_s": 12.900787401574803,
+            "tracking_rmse_nm": 0.4091630448099798,
+            "tr_rmse_nm": 0.71910423029206,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.335524553815019,
+            "peak_force_max_nN": 6.750940520735774
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 8.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 8.0,
+            "speedup_vs_2ums": 4.0,
+            "physical_scan_time_s": 6.4503937007874015,
+            "tracking_rmse_nm": 0.6916985341798364,
+            "tr_rmse_nm": 1.2496347639708998,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.794724705850872,
+            "peak_force_max_nN": 7.295378354067539
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 12.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 12.0,
+            "speedup_vs_2ums": 6.0,
+            "physical_scan_time_s": 4.300262467191601,
+            "tracking_rmse_nm": 0.9836398523051231,
+            "tr_rmse_nm": 1.7744875746216078,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 7.245007581741993,
+            "peak_force_max_nN": 7.740311531934084
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 16.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 16.0,
+            "speedup_vs_2ums": 8.0,
+            "physical_scan_time_s": 3.2251968503937007,
+            "tracking_rmse_nm": 1.273448325455925,
+            "tr_rmse_nm": 2.28026606732185,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 7.691436663756381,
+            "peak_force_max_nN": 8.128620592737274
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 20.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 19.999999999999996,
+            "speedup_vs_2ums": 9.999999999999998,
+            "physical_scan_time_s": 2.580157480314961,
+            "tracking_rmse_nm": 1.548855015660356,
+            "tr_rmse_nm": 2.7472815427549846,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 8.115604678362343,
+            "peak_force_max_nN": 8.519806969791622
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 28.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 28.0,
+            "speedup_vs_2ums": 14.0,
+            "physical_scan_time_s": 1.8429696287964004,
+            "tracking_rmse_nm": 2.0515734011836027,
+            "tr_rmse_nm": 3.5680281739350814,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 8.848360035415123,
+            "peak_force_max_nN": 9.115871064718487
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 32.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 32.0,
+            "speedup_vs_2ums": 16.0,
+            "physical_scan_time_s": 1.6125984251968504,
+            "tracking_rmse_nm": 2.281771366896907,
+            "tr_rmse_nm": 3.932308759698198,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 9.176637156413037,
+            "peak_force_max_nN": 9.399366863573633
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 40.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 39.99999999999999,
+            "speedup_vs_2ums": 19.999999999999996,
+            "physical_scan_time_s": 1.2900787401574805,
+            "tracking_rmse_nm": 2.70719754753745,
+            "tr_rmse_nm": 4.59073717916696,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 9.847320648058178,
+            "peak_force_max_nN": 10.008069865283066
+          }
+        ],
+        "cbf_predictive": [
+          {
+            "mode": "contact",
+            "v_max_um_s": 2.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 2.0000000000002873,
+            "speedup_vs_2ums": 1.0000000000001437,
+            "physical_scan_time_s": 25.801574803145897,
+            "tracking_rmse_nm": 0.33255138572250187,
+            "tr_rmse_nm": 0.5281665353844003,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.182490991056311,
+            "peak_force_max_nN": 6.58242743163425
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 4.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 3.54345711930744,
+            "speedup_vs_2ums": 1.77172855965372,
+            "physical_scan_time_s": 14.562938923438962,
+            "tracking_rmse_nm": 0.32098012313080626,
+            "tr_rmse_nm": 0.5461150913796525,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.185494614361998,
+            "peak_force_max_nN": 6.90648172276161
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 8.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 5.894582366136859,
+            "speedup_vs_2ums": 2.9472911830684296,
+            "physical_scan_time_s": 8.754335150654352,
+            "tracking_rmse_nm": 0.32343967192275114,
+            "tr_rmse_nm": 0.5735732573453921,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.260733520919562,
+            "peak_force_max_nN": 7.640013327162157
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 12.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 7.648382543301732,
+            "speedup_vs_2ums": 3.824191271650866,
+            "physical_scan_time_s": 6.746936272361533,
+            "tracking_rmse_nm": 0.3294801131489167,
+            "tr_rmse_nm": 0.5925345422906343,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.3089411771917785,
+            "peak_force_max_nN": 8.394516281678447
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 16.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 9.100872042793517,
+            "speedup_vs_2ums": 4.5504360213967585,
+            "physical_scan_time_s": 5.67013241848191,
+            "tracking_rmse_nm": 0.33469849148403064,
+            "tr_rmse_nm": 0.6056580527497071,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.309874094250176,
+            "peak_force_max_nN": 8.633266936823729
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 20.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 10.313922420791425,
+            "speedup_vs_2ums": 5.156961210395712,
+            "physical_scan_time_s": 5.003251672930415,
+            "tracking_rmse_nm": 0.3391310581449057,
+            "tr_rmse_nm": 0.6155938985599536,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.310831032704358,
+            "peak_force_max_nN": 8.633694562646344
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 28.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 12.277191854790205,
+            "speedup_vs_2ums": 6.1385959273951025,
+            "physical_scan_time_s": 4.203172045907644,
+            "tracking_rmse_nm": 0.34515796335717924,
+            "tr_rmse_nm": 0.6269010008626611,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.312430648121828,
+            "peak_force_max_nN": 8.670206043957432
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 32.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 13.105993033246673,
+            "speedup_vs_2ums": 6.552996516623336,
+            "physical_scan_time_s": 3.937370443841588,
+            "tracking_rmse_nm": 0.3481378094782195,
+            "tr_rmse_nm": 0.6310560467714343,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.313253082947182,
+            "peak_force_max_nN": 8.669848931871424
+          },
+          {
+            "mode": "contact",
+            "v_max_um_s": 40.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 14.560790392032729,
+            "speedup_vs_2ums": 7.280395196016364,
+            "physical_scan_time_s": 3.5439799775247818,
+            "tracking_rmse_nm": 0.3532727860180874,
+            "tr_rmse_nm": 0.6384994425836368,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 6.314879920570213,
+            "peak_force_max_nN": 8.669188855164425
+          }
+        ]
+      },
+      "tapping": {
+        "const_speed": [
+          {
+            "mode": "tapping",
+            "v_max_um_s": 2.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 2.0,
+            "speedup_vs_2ums": 1.0,
+            "physical_scan_time_s": 25.801574803149606,
+            "tracking_rmse_nm": 0.19738905608304297,
+            "tr_rmse_nm": 0.2461004583817831,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 37.82055405769838,
+            "peak_force_max_nN": 37.83673902646738
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 4.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 4.0,
+            "speedup_vs_2ums": 2.0,
+            "physical_scan_time_s": 12.900787401574803,
+            "tracking_rmse_nm": 0.3064470731557772,
+            "tr_rmse_nm": 0.5310584026855915,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 37.82386779741753,
+            "peak_force_max_nN": 37.94994511538226
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 8.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 8.0,
+            "speedup_vs_2ums": 4.0,
+            "physical_scan_time_s": 6.4503937007874015,
+            "tracking_rmse_nm": 0.6593977427902113,
+            "tr_rmse_nm": 1.1995960539991972,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 39.087628670553904,
+            "peak_force_max_nN": 39.20721884678291
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 12.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 12.0,
+            "speedup_vs_2ums": 6.0,
+            "physical_scan_time_s": 4.300262467191601,
+            "tracking_rmse_nm": 1.0352774840551862,
+            "tr_rmse_nm": 1.9035120580807638,
+            "parachuting_pct": 1.5625,
+            "peak_force_p98_nN": 38.94088636106256,
+            "peak_force_max_nN": 39.16756864240679
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 16.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 16.0,
+            "speedup_vs_2ums": 8.0,
+            "physical_scan_time_s": 3.2251968503937007,
+            "tracking_rmse_nm": 1.4399412398940636,
+            "tr_rmse_nm": 2.6189366587921414,
+            "parachuting_pct": 3.125,
+            "peak_force_p98_nN": 38.907610683205874,
+            "peak_force_max_nN": 38.969606498253036
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 20.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 19.999999999999996,
+            "speedup_vs_2ums": 9.999999999999998,
+            "physical_scan_time_s": 2.580157480314961,
+            "tracking_rmse_nm": 1.9421594886806757,
+            "tr_rmse_nm": 3.445859959685219,
+            "parachuting_pct": 3.90625,
+            "peak_force_p98_nN": 39.09030509783095,
+            "peak_force_max_nN": 39.209419686584745
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 28.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 28.0,
+            "speedup_vs_2ums": 14.0,
+            "physical_scan_time_s": 1.8429696287964004,
+            "tracking_rmse_nm": 3.0112354633419693,
+            "tr_rmse_nm": 5.078714596933525,
+            "parachuting_pct": 6.201171875,
+            "peak_force_p98_nN": 38.7303215686068,
+            "peak_force_max_nN": 39.210034285377105
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 32.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 32.0,
+            "speedup_vs_2ums": 16.0,
+            "physical_scan_time_s": 1.6125984251968504,
+            "tracking_rmse_nm": 3.50099521072505,
+            "tr_rmse_nm": 5.806938631481262,
+            "parachuting_pct": 6.25,
+            "peak_force_p98_nN": 38.8158348808263,
+            "peak_force_max_nN": 39.0362032365782
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 40.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 39.99999999999999,
+            "speedup_vs_2ums": 19.999999999999996,
+            "physical_scan_time_s": 1.2900787401574805,
+            "tracking_rmse_nm": 4.358155683408169,
+            "tr_rmse_nm": 7.066288563539783,
+            "parachuting_pct": 7.8125,
+            "peak_force_p98_nN": 38.8025408532774,
+            "peak_force_max_nN": 38.97771986016721
+          }
+        ],
+        "cbf_predictive": [
+          {
+            "mode": "tapping",
+            "v_max_um_s": 2.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 2.0000000000022538,
+            "speedup_vs_2ums": 1.0000000000011269,
+            "physical_scan_time_s": 25.80157480312053,
+            "tracking_rmse_nm": 0.19736480969549908,
+            "tr_rmse_nm": 0.24618341510539413,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 37.83618935789818,
+            "peak_force_max_nN": 38.87805448839104
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 4.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 3.5475662617880386,
+            "speedup_vs_2ums": 1.7737831308940193,
+            "physical_scan_time_s": 14.546070685735486,
+            "tracking_rmse_nm": 0.1652290789872514,
+            "tr_rmse_nm": 0.25422006853897283,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 37.836231371304194,
+            "peak_force_max_nN": 39.20061584404688
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 8.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 5.949127017011919,
+            "speedup_vs_2ums": 2.9745635085059594,
+            "physical_scan_time_s": 8.674070911368444,
+            "tracking_rmse_nm": 0.1551319030907356,
+            "tr_rmse_nm": 0.2688032174549558,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 38.52962246071467,
+            "peak_force_max_nN": 39.11607308115156
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 12.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 7.777122241414937,
+            "speedup_vs_2ums": 3.8885611207074686,
+            "physical_scan_time_s": 6.635249904071297,
+            "tracking_rmse_nm": 0.16117281235738118,
+            "tr_rmse_nm": 0.2878269701808607,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 38.66121147549516,
+            "peak_force_max_nN": 39.10483547019499
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 16.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 9.248866150602462,
+            "speedup_vs_2ums": 4.624433075301231,
+            "physical_scan_time_s": 5.579402790139615,
+            "tracking_rmse_nm": 0.16896892364607327,
+            "tr_rmse_nm": 0.30659576956595924,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 38.78684159165916,
+            "peak_force_max_nN": 39.03618716670676
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 20.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 10.487128197769001,
+            "speedup_vs_2ums": 5.243564098884501,
+            "physical_scan_time_s": 4.920617792893683,
+            "tracking_rmse_nm": 0.17773673354125633,
+            "tr_rmse_nm": 0.3287163604600487,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 38.84159710317291,
+            "peak_force_max_nN": 39.08273672082536
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 28.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 12.518057965202493,
+            "speedup_vs_2ums": 6.259028982601246,
+            "physical_scan_time_s": 4.1222967452095896,
+            "tracking_rmse_nm": 0.1977590871593605,
+            "tr_rmse_nm": 0.37183546462195005,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 39.00539142937407,
+            "peak_force_max_nN": 39.21039662601098
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 32.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 13.346402113424826,
+            "speedup_vs_2ums": 6.673201056712413,
+            "physical_scan_time_s": 3.866446490053888,
+            "tracking_rmse_nm": 0.2060038282146014,
+            "tr_rmse_nm": 0.3872680335882469,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 38.71532950033629,
+            "peak_force_max_nN": 39.13776295673621
+          },
+          {
+            "mode": "tapping",
+            "v_max_um_s": 40.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 14.694354164996236,
+            "speedup_vs_2ums": 7.347177082498118,
+            "physical_scan_time_s": 3.5117671063913973,
+            "tracking_rmse_nm": 0.22073542114901543,
+            "tr_rmse_nm": 0.4142033755149454,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 38.92808865100737,
+            "peak_force_max_nN": 39.140667685215384
+          }
+        ]
+      },
+      "wavemode": {
+        "const_speed": [
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 2.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 2.0,
+            "speedup_vs_2ums": 1.0,
+            "physical_scan_time_s": 25.801574803145897,
+            "tracking_rmse_nm": 0.33386937217225626,
+            "tr_rmse_nm": 0.5307063059624745,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.7853106525583224,
+            "peak_force_max_nN": 3.0314356187063596
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 4.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 4.0,
+            "speedup_vs_2ums": 2.0,
+            "physical_scan_time_s": 12.900787401572948,
+            "tracking_rmse_nm": 0.4162600993224084,
+            "tr_rmse_nm": 0.7322400001111168,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.904030477992427,
+            "peak_force_max_nN": 3.184888984573939
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 8.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 8.0,
+            "speedup_vs_2ums": 4.0,
+            "physical_scan_time_s": 6.450393700786474,
+            "tracking_rmse_nm": 0.7101432855586862,
+            "tr_rmse_nm": 1.2828383014408835,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 3.2236802834069556,
+            "peak_force_max_nN": 3.5606632670786533
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 12.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 11.999999999996428,
+            "speedup_vs_2ums": 5.999999999998214,
+            "physical_scan_time_s": 4.300262467192263,
+            "tracking_rmse_nm": 1.0132086419873785,
+            "tr_rmse_nm": 1.8258697062253677,
+            "parachuting_pct": 0.78125,
+            "peak_force_p98_nN": 3.535232686972579,
+            "peak_force_max_nN": 3.8649591804306276
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 16.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 16.0,
+            "speedup_vs_2ums": 8.0,
+            "physical_scan_time_s": 3.225196850393237,
+            "tracking_rmse_nm": 1.3116820346295168,
+            "tr_rmse_nm": 2.3362288737007004,
+            "parachuting_pct": 2.685546875,
+            "peak_force_p98_nN": 3.8295538546866883,
+            "peak_force_max_nN": 4.116827395174425
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 20.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 20.00000000000046,
+            "speedup_vs_2ums": 10.00000000000023,
+            "physical_scan_time_s": 2.5801574803145306,
+            "tracking_rmse_nm": 1.6056465055333766,
+            "tr_rmse_nm": 2.8211375713516187,
+            "parachuting_pct": 3.125,
+            "peak_force_p98_nN": 4.1009654281466625,
+            "peak_force_max_nN": 4.358711304530617
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 28.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 27.99999999999204,
+            "speedup_vs_2ums": 13.99999999999602,
+            "physical_scan_time_s": 1.8429696287966595,
+            "tracking_rmse_nm": 2.2067640491437768,
+            "tr_rmse_nm": 3.7495751328668434,
+            "parachuting_pct": 4.6875,
+            "peak_force_p98_nN": 4.540297906701628,
+            "peak_force_max_nN": 4.717955055232826
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 32.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 32.0,
+            "speedup_vs_2ums": 16.0,
+            "physical_scan_time_s": 1.6125984251966186,
+            "tracking_rmse_nm": 2.514134003164795,
+            "tr_rmse_nm": 4.20708402198753,
+            "parachuting_pct": 6.25,
+            "peak_force_p98_nN": 4.791258992762881,
+            "peak_force_max_nN": 4.93718920006186
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 40.0,
+            "use_cbf": false,
+            "effective_speed_um_s": 40.00000000000092,
+            "speedup_vs_2ums": 20.00000000000046,
+            "physical_scan_time_s": 1.2900787401572653,
+            "tracking_rmse_nm": 3.1297738188657918,
+            "tr_rmse_nm": 5.102616354414894,
+            "parachuting_pct": 7.8125,
+            "peak_force_p98_nN": 5.21871089840048,
+            "peak_force_max_nN": 5.322637864737809
+          }
+        ],
+        "cbf_predictive": [
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 2.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 2.0,
+            "speedup_vs_2ums": 1.0,
+            "physical_scan_time_s": 25.801574803145897,
+            "tracking_rmse_nm": 0.33386214124065905,
+            "tr_rmse_nm": 0.5307969046949524,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.7953929210947726,
+            "peak_force_max_nN": 3.065708047673915
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 4.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 3.532693372075514,
+            "speedup_vs_2ums": 1.766346686037757,
+            "physical_scan_time_s": 14.607310675246664,
+            "tracking_rmse_nm": 0.32235858269489875,
+            "tr_rmse_nm": 0.5485420690234136,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.7972695586947,
+            "peak_force_max_nN": 3.2754014855653177
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 8.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 5.858286549370543,
+            "speedup_vs_2ums": 2.9291432746852717,
+            "physical_scan_time_s": 8.808573833220297,
+            "tracking_rmse_nm": 0.32473580966060916,
+            "tr_rmse_nm": 0.5758088623533958,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.8389640634767117,
+            "peak_force_max_nN": 3.757516832526466
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 12.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 7.584773765635604,
+            "speedup_vs_2ums": 3.792386882817802,
+            "physical_scan_time_s": 6.80351862834599,
+            "tracking_rmse_nm": 0.33046483146369854,
+            "tr_rmse_nm": 0.5936028555334333,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.8799237367236743,
+            "peak_force_max_nN": 3.861306653599182
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 16.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 8.968274301203717,
+            "speedup_vs_2ums": 4.484137150601859,
+            "physical_scan_time_s": 5.753966468149357,
+            "tracking_rmse_nm": 0.3354068973631051,
+            "tr_rmse_nm": 0.606110712142075,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.88065376960838,
+            "peak_force_max_nN": 3.8611871782780574
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 20.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 10.101134109992351,
+            "speedup_vs_2ums": 5.050567054996176,
+            "physical_scan_time_s": 5.108649092703796,
+            "tracking_rmse_nm": 0.3393653481498745,
+            "tr_rmse_nm": 0.6150555957213735,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.8812499093492647,
+            "peak_force_max_nN": 3.86114332237633
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 28.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 11.884260617322497,
+            "speedup_vs_2ums": 5.942130308661248,
+            "physical_scan_time_s": 4.342142205386766,
+            "tracking_rmse_nm": 0.34523142022307496,
+            "tr_rmse_nm": 0.6274737148562206,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.880418507234945,
+            "peak_force_max_nN": 3.8611544265573303
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 32.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 12.617731980770529,
+            "speedup_vs_2ums": 6.308865990385264,
+            "physical_scan_time_s": 4.089732583077148,
+            "tracking_rmse_nm": 0.34772457745003005,
+            "tr_rmse_nm": 0.6321218910452739,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.879968196441508,
+            "peak_force_max_nN": 3.861178803726508
+          },
+          {
+            "mode": "wavemode",
+            "v_max_um_s": 40.0,
+            "use_cbf": true,
+            "effective_speed_um_s": 13.879404091895248,
+            "speedup_vs_2ums": 6.939702045947624,
+            "physical_scan_time_s": 3.717965790507172,
+            "tracking_rmse_nm": 0.35176899444331455,
+            "tr_rmse_nm": 0.6396958996335206,
+            "parachuting_pct": 0.0,
+            "peak_force_p98_nN": 2.8781769128528785,
+            "peak_force_max_nN": 3.861876725198004
+          }
+        ]
+      }
+    },
+    "cbf_highlights_at_v40": {
+      "contact": {
+        "const_rmse_nm": 2.70719754753745,
+        "cbf_rmse_nm": 0.3532727860180874,
+        "const_para_pct": 0.0,
+        "cbf_para_pct": 0.0,
+        "cbf_speedup_vs_2ums": 7.280395196016364,
+        "const_fpk98_nN": 9.847320648058178,
+        "cbf_fpk98_nN": 6.314879920570213
+      },
+      "tapping": {
+        "const_rmse_nm": 4.358155683408169,
+        "cbf_rmse_nm": 0.22073542114901543,
+        "const_para_pct": 7.8125,
+        "cbf_para_pct": 0.0,
+        "cbf_speedup_vs_2ums": 7.347177082498118,
+        "const_fpk98_nN": 38.8025408532774,
+        "cbf_fpk98_nN": 38.92808865100737
+      },
+      "wavemode": {
+        "const_rmse_nm": 3.1297738188657918,
+        "cbf_rmse_nm": 0.35176899444331455,
+        "const_para_pct": 7.8125,
+        "cbf_para_pct": 0.0,
+        "cbf_speedup_vs_2ums": 6.939702045947624,
+        "const_fpk98_nN": 5.21871089840048,
+        "cbf_fpk98_nN": 2.8781769128528785
+      }
+    }
+  }
+}

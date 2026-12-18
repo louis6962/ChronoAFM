@@ -1,0 +1,51 @@
+{
+  "challenge": "c2_07_afm_digital_twin",
+  "title": "ChronoAFM: Physics-Based Closed-Loop AFM Digital Twin",
+  "author": "Evan McCulley",
+  "voice": "macOS say -v Daniel -r 180",
+  "resolution": "1920x1080",
+  "fps": 25,
+  "duration_s": 123.68,
+  "acts": [
+    {
+      "act": 1,
+      "title": "Cantilever and Three-Mode Physics",
+      "start_s": 0.0,
+      "duration_s": 24.66,
+      "speech_s": 22.61,
+      "narration": "Atomic Force Microscopy feels a surface through a nanoscale tip on a vibrating cantilever. Our physics digital twin models contact, nonlinear tapping, and ten kilohertz WaveMode in one simulator. Watch the driven tip oscillate above a deforming surface, tracing the thirty-five degree tapping bistable loop and capturing cantilever ringing during WaveMode impacts."
+    },
+    {
+      "act": 2,
+      "title": "Held-Out Nanosurf Silicon Validation",
+      "start_s": 24.66,
+      "duration_s": 25.05,
+      "speech_s": 24.4,
+      "narration": "To validate against real hardware, we held out an entire unseen operator, Diana, from forty Nanosurf silicon scans. Because forward and backward scans reverse velocity, unknown surface height cancels in the cross-spectrum. Adding first-order Debye piezo creep locks the closed-loop Bode phase to zero point three six degrees and cuts blind trace-to-retrace error by fifty-nine point six percent."
+    },
+    {
+      "act": 3,
+      "title": "Hero 3D AFM Scan Race",
+      "start_s": 49.71,
+      "duration_s": 35.43,
+      "speech_s": 34.78,
+      "narration": "Now watch the digital twin scan that held-out silicon wafer with a four nanometer terrace and defect. On the left, a fast twenty-four micrometer per second scan overshoots the cliff edge, creating large error and force spikes. On the right, our causal Control Barrier Function controller predicts rising slope from the previous line, visibly slows the cantilever over the step edge, and accelerates across flat silicon. It scans nine point nine times faster than a slow baseline with zero parachuting, forty percent lower peak force, and zero point one nine nanometer error."
+    },
+    {
+      "act": 4,
+      "title": "Active Probe Design and Three-Mode Speedup",
+      "start_s": 85.14,
+      "duration_s": 26.0,
+      "speech_s": 25.35,
+      "narration": "On rigid silicon at half a nanonewton, passive topography leaves stiffness and adhesion unidentifiable. Optimal active probe design vetoes damaging force curves under a twenty nanonewton wear cap and shrinks parameter uncertainty ninety thousand fold. Across contact, tapping, and WaveMode nanostructures, causal control gives six point nine to seven point four times real speedup with zero parachuting."
+    },
+    {
+      "act": 5,
+      "title": "Open and Reproducible",
+      "start_s": 111.14,
+      "duration_s": 12.58,
+      "speech_s": 11.93,
+      "narration": "The entire closed-loop pipeline runs in a single pure CPU command with forty-three passing tests, verified on real Nanosurf measurements, and released openly under the MIT License."
+    }
+  ]
+}
